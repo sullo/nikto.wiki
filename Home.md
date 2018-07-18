@@ -1,7 +1,7 @@
 **Introduction**
 * Overview
 * Description
-* History
+* [[History]]
 
 **Installation**
 * PERL (*nix generic installation)
