@@ -53,7 +53,6 @@
 * Standard Methods
 * Global Variables
 * Test Identifiers
-* Code Copyrights
 
 **Troubleshooting**
 * [[SOCKS Proxies]]
