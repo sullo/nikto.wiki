@@ -56,9 +56,9 @@
 * Code Copyrights
 
 **Troubleshooting**
-* SOCKS Proxies
-* Debugging
-* Assistance
+* [[SOCKS Proxies]]
+* [[Debugging]]
+* [[Assistance]]
 
 **Licenses**
 * [[Nikto Licensing]]
