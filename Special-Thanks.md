@@ -1,6 +1,6 @@
 Many people have provided feedback, fixes, and suggestions over the years. This list is a small attempt to thank a few people, in no particular order:
 
-* Jericho ([attrition.org](http://attrition.org). Support/ideas/tests/corrections/spam and help matching OSVDB IDs to tests.
+* Jericho ([attrition.org](http://attrition.org)). Support/ideas/tests/corrections/spam and help matching OSVDB IDs to tests.
 
 * rain.forest.puppy: Whisker, LibWhisker
 
