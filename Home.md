@@ -1,7 +1,7 @@
 **Introduction**
 * Overview
 * Description
-* [[History & Trivia]]
+* [History & Trivia](History-&-Trivia)
 
 **Installation**
 * PERL (*nix generic installation)
