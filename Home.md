@@ -1,6 +1,5 @@
 **Introduction**
-* Overview
-* Description
+* [Overview & Description](Overview & Description)
 * [History & Trivia](History-&-Trivia)
 
 **Installation**
