@@ -1,5 +1,71 @@
-Welcome to the nikto wiki!
-Hello all,
+**Introduction**
+* Overview
+* Description
+* History
 
-I thought id be the first to start the Wiki... 
-Nikto is a great app and runs fast making it ideal for pipeline automation...
+**Installation**
+* PERL (*nix generic installation)
+* Docker
+* Windows
+
+**Usage**
+* Basic Testing
+* Multiple Port Testing
+* Multiple Host Testing
+* Using a Proxy
+* Updating
+* Integration with Nessus
+* Interactive Features
+* Updating
+
+**Command Line Options**
+* Annotated Option List
+* Verbosity & Debug Output
+* Scan Tuning
+* Saving Requests/Responses & Replaying
+
+**Plugins**
+* Enabling/Disabling Plugins
+* Plugin list
+
+**Configuration Files**
+* nikto.conf Location
+* Variables
+
+**Output and Reports**
+* Export Formats
+* HTML and XML Customization
+
+**Test Writing**
+* Scan Database Field Values
+* User-Defined Tests
+* Scan Database Syntax
+
+**Plugin Writing**
+* Initialization Phase
+* Start hook
+* Reconnaisance Phase
+* Scan Phase
+* Prefetch hook
+* Postfetch hook
+* Reporting Phase
+* Data Structures
+* Standard Methods
+* Global Variables
+* Test Identifiers
+* Code Copyrights
+
+**Troubleshooting**
+* SOCKS Proxies
+* Debugging
+* Assistance
+
+**Licenses**
+* Nikto
+* LibWhisker
+* Tests
+* Code Contributions
+
+**Credits**
+* Nikto
+* Special Thanks
