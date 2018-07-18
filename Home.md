@@ -61,10 +61,7 @@
 * Assistance
 
 **Licenses**
-* Nikto
-* LibWhisker
-* Tests
-* Code Contributions
+* [[Nikto Licensing]]
 
 **Credits**
 * [[Nikto]]
