@@ -7,7 +7,9 @@ In 2008, David Lodge officially joined the development team and assumed leadersh
 The original changelog can be found here: [https://github.com/sullo/nikto/blob/master/program/docs/CHANGES.txt](https://github.com/sullo/nikto/blob/master/program/docs/CHANGES.txt)
 
 
-|The name "Nikto" is taken from the movie "The Day the Earth Stood Still," and of course subsequent abuse by Bruce Campbell in the most excellent "Army of Darkness." The word crops up in many places including Star Wars, a possible covert Beatles album, and more--for additional trivia please see [blather.net](http://www.blather.net/theblather/1998/10/klaatu_barada_nikto_the_day_th/).|![Gort!](https://upload.wikimedia.org/wikipedia/en/0/03/Gort_Firing.jpg)|
+![Gort!](https://upload.wikimedia.org/wikipedia/en/0/03/Gort_Firing.jpg)
+
+The name "Nikto" is taken from the movie "The Day the Earth Stood Still," and of course subsequent abuse by Bruce Campbell in the most excellent "Army of Darkness." The word crops up in many places including Star Wars, a possible covert Beatles album, and more--for additional trivia please see [blather.net](http://www.blather.net/theblather/1998/10/klaatu_barada_nikto_the_day_th/).
 
 **Pronunciation**
 
