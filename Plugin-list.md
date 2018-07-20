@@ -120,8 +120,8 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
   * Dictionary attack - Attempts to dictionary attack commonly known directories/files
   * Options:
-  *  method: Method to use to enumerate.
-  *  dictionary: Dictionary of paths to look for.
+    *  method: Method to use to enumerate.
+    *  dictionary: Dictionary of paths to look for.
 
 * **Plugin: robots**
 
