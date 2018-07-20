@@ -1,4 +1,4 @@
-Starting in Nikto 2.1.2 [[Plugin list]](plugins) can be selected on an individual basis and may have parameters passed directly to them.
+Starting in Nikto 2.1.2 [plugins](Plugin list) can be selected on an individual basis and may have parameters passed directly to them.
 
 A plugin selection string may be passed on the command line through the -Plugin parameter. It consists of a semi-colon separated list of plugin names with option parameters placed in brackets. In simple form a plugin statement is like:
 
