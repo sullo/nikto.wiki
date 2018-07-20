@@ -29,3 +29,9 @@ Other required/helpful modules (most/all included in Perl installations):
 * Socket
 * IO::Socket
 
+**Unsupported Situations**
+
+Several operating systems, such as Kali Linux, have packages for or come pre-installed with Nikto. While we do our best to support running on these platforms, a stand-alone portable installation is our primary focus and is what we support. If you are experiencing difficulty with one of these alternative installations, please consider checking with the OS/package maintainer as we are not aware of what changes may have been made to Nikto or its layout. 
+
+For resolution of problems, it is often best to install a clean portable version of Nikto and run to determine if it behaves properly. Bear in mind path issues and precedence of config files/plugins may cause confusion when running one installation versus another. 
+
