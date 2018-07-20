@@ -18,10 +18,10 @@
 * [[Updating]]
 
 **Command Line Options**
-* Annotated Option List
-* Verbosity & Debug Output
-* Scan Tuning
-* Saving Requests/Responses & Replaying
+* [[Annotated Option List
+* [[Verbosity & Debug Output
+* [[Scan Tuning
+* [[Saving Requests/Responses & Replaying
 
 **Plugins**
 * [[Selecting Plugins]]
@@ -36,22 +36,22 @@
 * [[HTML and XML Customization]]
 
 **Test Writing**
-* Scan Database Field Values
-* User-Defined Tests
-* Scan Database Syntax
+* [[Scan Database Field Values]]
+* [[User-Defined Tests]]
+* [[Scan Database Syntax]]
 
 **Plugin Writing**
-* Initialization Phase
-* Start hook
-* Reconnaisance Phase
-* Scan Phase
-* Prefetch hook
-* Postfetch hook
-* Reporting Phase
-* Data Structures
-* Standard Methods
-* Global Variables
-* Test Identifiers
+* [[Initialization Phase]]
+* [[Start hook]]
+* [[Reconnaissance Phase]]
+* [[Scan Phase]]
+* [[Prefetch hook]]
+* [[Postfetch hook]]
+* [[Reporting Phase]]
+* [[Data Structures]]
+* [[Standard Methods]]
+* [[Global Variables]]
+* [[Test Identifiers]]
 
 **Troubleshooting**
 * [[SOCKS Proxies]]
