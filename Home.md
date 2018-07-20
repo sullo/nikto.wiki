@@ -24,7 +24,7 @@
 * Saving Requests/Responses & Replaying
 
 **Plugins**
-* Enabling/Disabling Plugins
+* [[Selecting Plugins]]
 * [[Plugin list]]
 
 **Configuration Files**
