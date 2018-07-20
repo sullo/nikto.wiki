@@ -13,10 +13,9 @@
 * Multiple Port Testing
 * Multiple Host Testing
 * Using a Proxy
-* Updating
 * Integration with Nessus
 * Interactive Features
-* Updating
+* [[Updating]]
 
 **Command Line Options**
 * Annotated Option List
