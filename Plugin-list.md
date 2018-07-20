@@ -31,8 +31,8 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
   * Drupal Specific Tests - Performs a selection of drupal specific tests
   * Options:
-  *  0: Flag to tell plugin to enumerate modules
-  *  path: Basic path for modules (can usually be found in page source).
+    *  0: Flag to tell plugin to enumerate modules
+    *  path: Basic path for modules (can usually be found in page source).
 
 * **Plugin: cgi**
 
