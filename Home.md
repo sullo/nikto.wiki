@@ -18,10 +18,10 @@
 * [[Updating]]
 
 **Command Line Options**
-* [[Annotated Option List
-* [[Verbosity & Debug Output
-* [[Scan Tuning
-* [[Saving Requests/Responses & Replaying
+* [[Annotated Option List]]
+* [[Verbosity & Debug Output]]
+* [[Scan Tuning]]
+* [[Saving Requests/Responses & Replaying]]
 
 **Plugins**
 * [[Selecting Plugins]]
