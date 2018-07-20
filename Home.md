@@ -4,17 +4,17 @@
 
 **Installation**
 * [PERL (*nix generic installation)](Install-Unix)
-* Docker
-* Windows
-* Kali (Special Notes)
+* [[Docker]]
+* [[Windows]]
+* [[Kali (Special Notes)]]
 
 **Usage**
-* Basic Testing
-* Multiple Port Testing
-* Multiple Host Testing
-* Using a Proxy
-* Integration with Nessus
-* Interactive Features
+* [[Basic Testing]]
+* [[Multiple Port Testing]]
+* [[Multiple Host Testing]]
+* [[Using a Proxy]]
+* [[Integration with Nessus]]
+* [[Interactive Features]]
 * [[Updating]]
 
 **Command Line Options**
@@ -28,12 +28,12 @@
 * [[Plugin list]]
 
 **Configuration Files**
-* nikto.conf Location
-* Variables
+* [[nikto.conf]]
+* [[Config Variables]]
 
 **Output and Reports**
-* Export Formats
-* HTML and XML Customization
+* [[Export Formats]]
+* [[HTML and XML Customization]]
 
 **Test Writing**
 * Scan Database Field Values
