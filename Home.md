@@ -3,9 +3,10 @@
 * [History & Trivia](History-&-Trivia)
 
 **Installation**
-* PERL (*nix generic installation)
+* [PERL (*nix generic installation)]([[Install-Unix]])
 * Docker
 * Windows
+* Kali (Special Notes)
 
 **Usage**
 * Basic Testing
