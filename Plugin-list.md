@@ -11,149 +11,149 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
 ***
 
-** Plugin: report_csv**
+**Plugin: report_csv**
 
  CSV reports - Produces a CSV report.
 
-** Plugin: outdated**
+**Plugin: outdated**
 
  Outdated - Checks to see whether the web server is the latest version.
 
-** Plugin: ssl**
+**Plugin: ssl**
 
  SSL and cert checks - Perform checks on SSL/Certificates
 
-** Plugin: content_search**
+**Plugin: content_search**
 
  Content Search - Search resultant content for interesting strings
 
-** Plugin: drupal**
+**Plugin: drupal**
 
  Drupal Specific Tests - Performs a selection of drupal specific tests
  Options:
   0: Flag to tell plugin to enumerate modules
   path: Basic path for modules (can usually be found in page source).
 
-** Plugin: cgi**
+**Plugin: cgi**
 
  CGI - Enumerates possible CGI directories.
 
-** Plugin: favicon**
+**Plugin: favicon**
 
  Favicon - Checks the web server's favicon against known favicons.
 
-** Plugin: headers**
+**Plugin: headers**
 
  HTTP Headers - Performs various checks against the headers returned from an HTTP request.
 
-** Plugin: report_json**
+**Plugin: report_json**
 
  JSON reports - Produces a JSON report.
 
-** Plugin: shellshock**
+**Plugin: shellshock**
 
  shellshock - Look for the bash 'shellshock' vulnerability.
  Options:
   uri: uri to assess
 
-** Plugin: sitefiles**
+**Plugin: sitefiles**
 
  Site Files - Look for interesting files based on the site's IP/name
 
-** Plugin: negotiate**
+**Plugin: negotiate**
 
  Negotiate - Checks the mod_negotiation MultiViews.
 
-** Plugin: put_del_test**
+**Plugin: put_del_test**
 
  Put/Delete test - Attempts to upload and delete files through the PUT and DELETE HTTP methods.
 
-** Plugin: report_sqlg**
+**Plugin: report_sqlg**
 
  Generic SQL reports - Produces SQL inserts into a generic database.
 
-** Plugin: report_nbe**
+**Plugin: report_nbe**
 
  NBE reports - Produces a NBE report.
 
-** Plugin: cookies**
+**Plugin: cookies**
 
  HTTP Cookie Internal IP - Looks for internal IP addresses in cookies returned from an HTTP request.
 
-** Plugin: ms10_070**
+**Plugin: ms10_070**
 
  https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-070 Check - Determine if a site is vulnerable to https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-070
 
-** Plugin: fileops**
+**Plugin: fileops**
 
  File Operations - Saves results to a text file.
 
-** Plugin: report_html**
+**Plugin: report_html**
 
  Report as HTML - Produces an HTML report.
 
-** Plugin: auth**
+**Plugin: auth**
 
  Guess authentication - Attempt to guess authentication realms
 
-** Plugin: dishwasher**
+**Plugin: dishwasher**
 
  dishwasher - Look for the dishwasher directory traversal vulnerability.
 
-** Plugin: dir_traversal**
+**Plugin: dir_traversal**
 
  Directory Traversal - Check applications / servers for directory traversal vulnerabilities.
 
-** Plugin: domino**
+**Plugin: domino**
 
  IBM/Lotus Domino Specific Tests - Performs a selection of IBM/Louts Domino specific tests to identify Domino specific files accessible without authentication and the version of the server
 
-** Plugin: httpoptions**
+**Plugin: httpoptions**
 
  HTTP Options - Performs a variety of checks against the HTTP options returned from the server.
 
-** Plugin: report_xml**
+**Plugin: report_xml**
 
  Report as XML - Produces an XML report.
 
-** Plugin: dictionary**
+**Plugin: dictionary**
 
  Dictionary attack - Attempts to dictionary attack commonly known directories/files
  Options:
   method: Method to use to enumerate.
   dictionary: Dictionary of paths to look for.
 
-** Plugin: robots**
+**Plugin: robots**
 
  Robots - Checks whether there's anything within the robots.txt file and analyses it for other paths to pass to other scripts.
  Options:
   nocheck: Flag to disable checking entries in robots file.
 
-** Plugin: msgs**
+**Plugin: msgs**
 
  Server Messages - Checks the server version against known issues.
 
-** Plugin: paths**
+**Plugin: paths**
 
  Path Search - Look at link paths to help populate variables
 
-** Plugin: parked**
+**Plugin: parked**
 
  Parked Detection - Checks to see whether the host is parked at a registrar or ad location.
 
-** Plugin: strutshock**
+**Plugin: strutshock**
 
  strutshock - Look for the 'strutshock' vulnerability.
 
-** Plugin: apache_expect_xss**
+**Plugin: apache_expect_xss**
 
  Apache Expect XSS - Checks whether the web servers has a cross-site scripting vulnerability through the Expect: HTTP header
 
-** Plugin: report_text**
+**Plugin: report_text**
 
  Text reports - Produces a text report.
 
-** Plugin: siebel**
+**Plugin: siebel**
 
  Siebel Checks - Performs a set of checks against an installed Siebel application
  Options:
@@ -162,7 +162,7 @@ In addition to the plugins, several macro "names" exist for ease of use.
   application: Application to attack
   languages: List of Languages
 
-** Plugin: apacheusers**
+**Plugin: apacheusers**
 
  Apache Users - Checks whether we can enumerate usernames directly from the web server
  Options:
@@ -172,15 +172,15 @@ In addition to the plugins, several macro "names" exist for ease of use.
   size: Maximum size of username if bruteforcing
   home: Look for ~user to enumerate
 
-** Plugin: embedded**
+**Plugin: embedded**
 
  Embedded Detection - Checks to see whether the host is an embedded server.
 
-** Plugin: clientaccesspolicy**
+**Plugin: clientaccesspolicy**
 
  clientaccesspolicy.xml - Checks whether a client access file exists, and if it contains a wildcard entry.
 
-** Plugin: tests**
+**Plugin: tests**
 
  Nikto Tests - Test host with the standard Nikto tests
  Options:
@@ -189,7 +189,7 @@ In addition to the plugins, several macro "names" exist for ease of use.
   passfiles: Flag to indicate whether to check for common password files
   all: Flag to indicate whether to check all files with all directories
 
-** Plugin: mutiple_index**
+**Plugin: mutiple_index**
 
  Multiple Index - Checks for multiple index files
 
