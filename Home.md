@@ -25,7 +25,7 @@
 
 **Plugins**
 * Enabling/Disabling Plugins
-* Plugin list
+* [[Plugin list]]
 
 **Configuration Files**
 * nikto.conf Location
