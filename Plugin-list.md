@@ -82,7 +82,7 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
 * **Plugin: ms10_070**
 
-Determine if a site is vulnerable to [https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-070](MS-10-070)
+  *Determine if a site is vulnerable to [https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-070](MS-10-070)
 
 * **Plugin: fileops**
 
