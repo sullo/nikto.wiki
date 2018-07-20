@@ -4,7 +4,7 @@ Generic unix/linux installations (including Mac OS X) require a [Perl 5](https:/
 
 **Install Source**
 
-It is _highly_ recommended that your installation be run from the [git repository](https://github.com/sullo/nikto) or using the latest [auto-generated zip file](Latest GitHub Release), if necessary. Nikto is not currently packaged on any release schedule (the git version identifies as v2.1.6). 
+It is _highly_ recommended that your installation be run from the [git repository](https://github.com/sullo/nikto) or using the latest [auto-generated zip file](https://github.com/sullo/nikto/archive/master.zip), if necessary. Nikto is not currently packaged on any release schedule (the git version identifies as v2.1.6). 
 
 [https://github.com/sullo/nikto](https://github.com/sullo/nikto)
 
