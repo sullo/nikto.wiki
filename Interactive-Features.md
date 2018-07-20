@@ -18,3 +18,12 @@ During an active scan, pressing any of the keys below will turn on or off the li
 **Examples**
 *  Progress Reporting (SPACE)
 ![SPACE - Progress Report](https://cirt.net/images/blogs/blog-nikto-status.png)
+
+* Verbose Output (v)
+![Verbose Output](https://cirt.net/images/blogs/blog-nikto-verbose.png)
+
+* Debug Output (d)
+![Debug output](https://cirt.net/images/blogs/blog-nikto-debug.png)
+
+* Pause (P)
+![Pause](https://cirt.net/images/blogs/blog-nikto-pause.png)
