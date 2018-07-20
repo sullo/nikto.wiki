@@ -127,7 +127,7 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
   * Robots - Checks whether there's anything within the robots.txt file and analyses it for other paths to pass to other scripts.
   * Options:
-  *  nocheck: Flag to disable checking entries in robots file.
+    *  nocheck: Flag to disable checking entries in robots file.
 
 * **Plugin: msgs**
 
@@ -157,20 +157,20 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
   * Siebel Checks - Performs a set of checks against an installed Siebel application
   * Options:
-  *  enumerate: Flag to indicate whether we shall attempt to enumerate known apps
-  *  applications: List of applications
-  *  application: Application to attack
-  *  languages: List of Languages
+    *  enumerate: Flag to indicate whether we shall attempt to enumerate known apps
+    *  applications: List of applications
+    *  application: Application to attack
+    *  languages: List of Languages
 
 * **Plugin: apacheusers**
 
   * Apache Users - Checks whether we can enumerate usernames directly from the web server
   * Options:
-  *  enumerate: Flag to indicate whether to attempt to enumerate users
-  *  cgiwrap: User cgi-bin/cgiwrap to enumerate
-  *  dictionary: Filename for a dictionary file of users
-  *  size: Maximum size of username if bruteforcing
-  *  home: Look for ~user to enumerate
+    *  enumerate: Flag to indicate whether to attempt to enumerate users
+    *  cgiwrap: User cgi-bin/cgiwrap to enumerate
+    *  dictionary: Filename for a dictionary file of users
+    *  size: Maximum size of username if bruteforcing
+    *  home: Look for ~user to enumerate
 
 * **Plugin: embedded**
 
@@ -184,10 +184,10 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
   * Nikto Tests - Test host with the standard Nikto tests
   * Options:
-  *  tids: A range of testids that will only be run
-  *  report: Report a status after the passed number of tests
-  *  passfiles: Flag to indicate whether to check for common password files
-  *  all: Flag to indicate whether to check all files with all directories
+    *  tids: A range of testids that will only be run
+    *  report: Report a status after the passed number of tests
+    *  passfiles: Flag to indicate whether to check for common password files
+    *  all: Flag to indicate whether to check all files with all directories
 
 * **Plugin: mutiple_index**
 
