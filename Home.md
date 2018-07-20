@@ -3,7 +3,7 @@
 * [History & Trivia](History-&-Trivia)
 
 **Installation**
-* [PERL (*nix generic installation)]([[Install-Unix]])
+* [PERL (*nix generic installation)](Install-Unix)
 * Docker
 * Windows
 * Kali (Special Notes)
