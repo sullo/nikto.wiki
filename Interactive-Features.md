@@ -14,3 +14,7 @@ During an active scan, pressing any of the keys below will turn on or off the li
 * **q** - Quit (gracefully)
 * **N** - Next host/post
 * **P** - Pause
+
+**Examples**
+*  Progress Reporting (SPACE)
+![SPACE - Progress Report](https://cirt.net/images/blogs/blog-nikto-status.png)
