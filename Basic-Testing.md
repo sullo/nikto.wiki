@@ -28,7 +28,9 @@ Nikto support scanning multiple hosts in the same session via a text file of hos
 This is an example of a valid hosts file:
 
 `192.168.0.1:80`
+
 `http://192.168.0.1:8080/`
+
 `192.168.0.3`
 
 Note: Although this functionality can be used, Nikto+Perl's memory utilization is not awesome and should be taken into consideration. It is likely a better idea to create a wrapper bash script or other program to run the host/port combinations sequentially so that memory is freed after each. 
