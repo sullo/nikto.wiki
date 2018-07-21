@@ -8,4 +8,4 @@ To set the proxy on the command line, you can also use the -useproxy option with
 
 `./nikto.pl -h localhost -useproxy http://localhost:8080/`
 
-[SOCKS Proxies](SOCKS Proxies) are not directly supported, however can be used via proxychains or similar program.
+[SOCKS Proxies](SOCKS-Proxies) are not directly supported, however can be used via proxychains or similar program.
