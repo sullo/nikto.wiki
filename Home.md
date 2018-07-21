@@ -68,4 +68,4 @@
 * Faraday
 * Seccubus
 * [[Integration with Nessus]]
-* [https://github.com/zerstoeren/nikto_batch_scanner](Nikto Batch Scanner)
+* [Nikto Batch Scanner](https://github.com/zerstoeren/nikto_batch_scanner)
