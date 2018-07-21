@@ -13,7 +13,6 @@
 * [[Multiple Port Testing]]
 * [[Multiple Host Testing]]
 * [[Using a Proxy]]
-* [[Integration with Nessus]]
 * [[Interactive Features]]
 * [[Updating]]
 
@@ -64,3 +63,9 @@
 **Credits**
 * [[Nikto]]
 * [[Special Thanks]]
+
+**Integrations/Related Projects**
+* Faraday
+* Seccubus
+* [[Integration with Nessus]]
+* (Nikto Batch Scanner)[https://github.com/zerstoeren/nikto_batch_scanner]
