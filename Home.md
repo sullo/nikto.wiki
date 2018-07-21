@@ -10,8 +10,6 @@
 
 **Usage**
 * [[Basic Testing]]
-* [[Multiple Port Testing]]
-* [[Multiple Host Testing]]
 * [[Using a Proxy]]
 * [[Interactive Features]]
 * [[Updating]]
