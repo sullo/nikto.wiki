@@ -48,13 +48,17 @@ SKIPPORTS=21 111
 
 Contains a space separated list of Test IDs (tids) that Nikto will not run on the system, for example:
 
-> SKIPIDS=000045 000345
+```
+SKIPIDS=000045 000345
+```
 
 _Note, this filter only applies to tests in the db_tests database_
 
 Default Setting
 
-> SKIPIDS=
+```
+SKIPIDS=
+```
 
 **DEFAULTHTTPVER**
 
@@ -62,7 +66,9 @@ Defines the default version of HTTP that Nikto will use, unless superceded by a 
 
 Default Setting
 
-> DEFAULTHTTPVER=1.1
+```
+DEFAULTHTTPVER=1.1
+```
 
 **UPDATES**
 
@@ -70,21 +76,29 @@ If the outdated Nikto plugin sees a web server it doesn't know of, or a version 
 
 This item can be set to one of the below values:
 
-> UPDATES=yes
+```
+UPDATES=yes
+```
 
 Display each submission and ask for permission before it is sent
 
-> UPDATES=no
+```
+UPDATES=no
+```
 
 Do not send any data back to cirt.net
 
-> UPDATES=auto
+```
+UPDATES=auto
+```
 
 Send data back to cirt.net with no prompting
 
 Default Setting
 
-> UPDATES=yes
+```
+UPDATES=yes
+```
 
 **LW_SSL_ENGINE**
 
@@ -92,21 +106,29 @@ Force LibWhisker to use the specified SSL library instead of the default select 
 
 This item can be set to one of the below values:
 
-> LW_SSL_ENGINE=auto
+```
+LW_SSL_ENGINE=auto
+```
 
 use auto-selection
 
->LW_SSL_ENGINE=SSL
+```
+LW_SSL_ENGINE=SSL
+```
 
 use Net::SSL
 
->LW_SSL_ENGINE=SSLeay
+```
+LW_SSL_ENGINE=SSLeay
+```
 
 use Net::SSLeay
 
 Default Setting
 
-> LW_SSL_ENGINE=auto
+```
+LW_SSL_ENGINE=auto
+```
 
 **MAX_WARN**
 
@@ -114,7 +136,9 @@ Produces a warning of a number of MOVED responses are retrieved.
 
 Default Setting
 
-> MAX_WARN=20
+```
+MAX_WARN=20
+```
 
 **PROMPTS**
 
@@ -122,7 +146,9 @@ Disables Nikto prompts if set to "no".
 
 Default Setting
 
-> PROMPTS=
+```
+PROMPTS=
+```
 
 **CIRT**
 
@@ -130,7 +156,9 @@ The IP address that Nikto will use to update the databases and plugins, or will 
 
 Default Setting
 
-> CIRT=107.170.99.251
+```
+CIRT=107.170.99.251
+```
 
 **PROXYHOST, PROXYPORT, PROXYUSER, PROXYPASS**
 
@@ -138,23 +166,26 @@ Address, port and username password of a proxy to relay all requests through. No
 
 Default Setting
 
-> PROXYHOST=
-
-> PROXYPORT=
-
-> PROXYUSER=
-
-> PROXYPASS=
+```
+PROXYHOST=
+PROXYPORT=
+PROXYUSER=
+PROXYPASS=
+```
 
 **STATIC-COOKIE**
 
 Adds the supplied cookie(s) to all requests made via Nikto. This is generally useful is an authentication cookie is required for a website. Separate cookies with a semi-colon, for example:
 
-> STATIC-COOKIE="name=value";"something=nothing";
+```
+STATIC-COOKIE="name=value";"something=nothing";
+```
 
 Default Setting
 
-> STATIC-COOKIE=
+```
+STATIC-COOKIE=
+```
 
 **CHECKMETHODS**
 
@@ -164,7 +195,9 @@ If this setting is missing from the configuration file, then Nikto will default 
 
 Default Setting
 
-> CHECKMETHODS=HEAD GET
+```
+CHECKMETHODS=HEAD GET
+```
 
 **EXECDIR, PLUGINDIR, TEMPLATEDIR, DBDIR, DOCDIR**
 
@@ -172,29 +205,27 @@ Defines where to find the location of Nikto, its plugins, databases, XML/HTML te
 
 Default Setting
 
-> EXECDIR=.
-
-> PLUGINDIR=EXECDIR/plugins
-
-> TEMPLATEDIR=EXECDIR/templates
-
-> DBDIR=EXECDIR/databases
-
-> DOCDIR=EXECDIR/docs
+```
+EXECDIR=.
+PLUGINDIR=EXECDIR/plugins
+TEMPLATEDIR=EXECDIR/templates
+DBDIR=EXECDIR/databases
+DOCDIR=EXECDIR/docs
+```
 
 **USERAGENT**
 
 Set Nikto's User-Agent string. Variables can be set to be replaced on requests:
 
-> @VERSION     - Nikto version
-
-> @TESTID      - Test identifier
-
-> @EVASIONS    - List of active evasions
+* @VERSION     - Nikto version
+* @TESTID      - Test identifier
+* @EVASIONS    - List of active evasions
 
 Default Setting
 
-> USERAGENT=Mozilla/5.00 (Nikto/@VERSION) (Evasions:@EVASIONS) (Test:@TESTID)
+```
+USERAGENT=Mozilla/5.00 (Nikto/@VERSION) (Evasions:@EVASIONS) (Test:@TESTID)
+```
 
 **FAILURES**
 
