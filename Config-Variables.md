@@ -98,3 +98,70 @@ use Net::SSLeay
 Default Setting
 
 > LW_SSL_ENGINE=auto
+
+**MAX_WARN**
+
+Produces a warning of a number of MOVED responses are retrieved. This is currently unused.
+
+Default Setting
+
+> MAX_WARN=20
+
+**PROMPTS**
+
+Disables Nikto prompts if set to "no". This is only used to prompt for proxy authentication and sending updates.
+
+Default Setting
+
+> PROMPTS=
+
+**CIRT**
+
+The IP address that Nikto will use to update the databases and plugins, or will send version information back to (as described in the UPDATES item).
+
+Default Setting
+
+> CIRT=174.142.17.165
+
+**PROXYHOST, PROXYPORT, PROXYUSER, PROXYPASS**
+
+Address, port and username password of a proxy to relay all requests through. Note, to use a proxy, you must set the configuration items in the configuration file and supply the -useproxy switch to the command line.
+
+Default Setting
+
+> PROXYHOST=
+> PROXYPORT=
+> PROXYUSER=
+> PROXYPASS=
+
+**STATIC-COOKIE**
+
+Adds the supplied cookie(s) to all requests made via Nikto. This is generally useful is an authentication cookie is required for a website. Separate cookies with a semi-colon, for example:
+
+> STATIC-COOKIE="cookie1"="cookie value";"cookie2"="cookie val"
+
+Default Setting
+
+> STATIC-COOKIE=
+
+**CHECKMETHODS**
+
+Nikto will attempt to identify targets as webservers by sending a request to fetch the / URI via certain HTTP methods. Some web servers do not implement all HTTP methods and may cause Nikto to fail to identify the web server correctly if it doesn't support the method being used.
+
+If this setting is missing from the configuration file, then Nikto will default back to the Nikto 2.02 default of HEAD.
+
+Default Setting
+
+> CHECKMETHODS=HEAD GET
+
+**EXECDIR, PLUGINDIR, TEMPLATEDIR, DBDIR, DOCDIR**
+
+Defines where to find the location of Nikto, its plugins, databases, XML/HTML templates and documents. This should only normally be changed if repackaging Nikto to work with different file system standards. Nikto will use the EXECDIR item to guess the other directories.
+
+Default Setting
+
+> EXECDIR=.
+> PLUGINDIR=EXECDIR/plugins
+> TEMPLATEDIR=EXECDIR/templates
+> DBDIR=EXECDIR/databases
+> DOCDIR=EXECDIR/docs
