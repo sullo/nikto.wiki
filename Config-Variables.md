@@ -76,3 +76,25 @@ Send data back to cirt.net with no prompting
 Default Setting
 
 > UPDATES=yes
+
+**LW_SSL_ENGINE**
+
+Force LibWhisker to use the specified SSL library instead of the default select (Net::SSLeay, if available).
+
+This item can be set to one of the below values:
+
+> LW_SSL_ENGINE=auto
+
+use auto-selection
+
+**LW_SSL_ENGINE=SSL**
+
+use Net::SSL
+
+**LW_SSL_ENGINE=SSLeay**
+
+use Net::SSLeay
+
+Default Setting
+
+> LW_SSL_ENGINE=auto
