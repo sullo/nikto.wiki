@@ -4,12 +4,15 @@ The configuration files are formated like a standard Unix configuration file: bl
 
 Default options that should always be passed to the command line. For example:
 
-> CLIOPTS=-output results.txt -Format text
+```
+CLIOPTS=-output results.txt -Format text
+```
 
 Default Setting
 
-> CLIOPTS=
-
+```
+CLIOPTS=
+```
 
 **NIKTODTD**
 
@@ -17,7 +20,9 @@ Path to the location of the DTD used for XML output. If the path is not absolute
 
 Default Setting
 
-> NIKTODTD=docs/nikto.dtd
+```
+NIKTODTD=docs/nikto.dtd
+```
 
 **RFIURL**
 
@@ -25,7 +30,9 @@ Full URL to an file for remote file inclusion. This file should contain a call t
 
 Default Setting
 
-> RFIURL=http://cirt.net/rfiinc.txt?
+```
+RFIURL=http://cirt.net/rfiinc.txt?
+```
 
 **SKIPPORTS**
 
@@ -33,7 +40,9 @@ This configuration item defines ports that would never be scanned by Nikto.
 
 Default Setting
 
-> SKIPPORTS=21 111
+```
+SKIPPORTS=21 111
+```
 
 **SKIPIDS**
 
