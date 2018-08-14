@@ -1,7 +1,9 @@
 Though some checks can be found in other plugins, the db_tests contains the bulk of the web tests. Here is a description of the fields:
 
+| Field | Description |
+| --- | --- |
 | Test ID | Nikto test ID |
-| OSVDB-ID | Corresponding vulnerability entry number for osvdb.org |
+| OSVDB-ID | Corresponding vulnerability entry number for osvdb.org (legacy) |
 | Server Type | Generic server matching type |
 | URI | URI to retrieve |
 | HTTP Method | HTTP method to use for URI |
