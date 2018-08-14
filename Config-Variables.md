@@ -10,3 +10,11 @@ Default Setting
 
 > CLIOPTS=
 
+
+**NIKTODTD**
+
+Path to the location of the DTD used for XML output. If the path is not absolute then it will be relative to the directory where Nikto is executed.
+
+Default Setting
+
+> NIKTODTD=docs/nikto.dtd
