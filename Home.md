@@ -37,7 +37,7 @@
 * [[User-Defined Tests]]
 * [[Scan Database Syntax]]
 
-**Plugin Writing**
+**Plugin/Code Writing**
 * [[Plugin Overview]]
 * [[Initialization Phase]]
 * [[Start hook]]
