@@ -8,5 +8,5 @@ Default options that should always be passed to the command line. For example:
 
 Default Setting
 
-```CLIOPTS=```
+> CLIOPTS=
 
