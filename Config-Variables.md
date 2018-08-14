@@ -41,5 +41,38 @@ Contains a space separated list of Test IDs (tids) that Nikto will not run on th
 
 > SKIPIDS=000045 000345
 
-Note, this filter only applies to tests in the db_tests database
+_Note, this filter only applies to tests in the db_tests database_
 
+Default Setting
+
+> SKIPIDS=
+
+**DEFAULTHTTPVER**
+
+Defines the default version of HTTP that Nikto will use, unless superceded by a specific test. Usually keeping this to the default will suffice, though some web servers may only work with later versions of the HTTP protocol.
+
+Default Setting
+
+> DEFAULTHTTPVER=1.0
+
+**UPDATES**
+
+If the outdated Nikto plugin sees a web server it doesn't know of, or a version that is later than that defined in db_outdated, then it will send this information back to cirt.net for inclusion in future versions of Nikto. Server specific information (e.g. IP addresses or hostnames) are not sent.
+
+This item can be set to one of the below values:
+
+> UPDATES=yes
+
+Display each submission and ask for permission before it is sent
+
+> UPDATES=no
+
+Do not send any data back to cirt.net
+
+> UPDATES=auto
+
+Send data back to cirt.net with no prompting
+
+Default Setting
+
+> UPDATES=yes
