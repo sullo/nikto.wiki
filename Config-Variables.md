@@ -53,7 +53,7 @@ Defines the default version of HTTP that Nikto will use, unless superceded by a 
 
 Default Setting
 
-> DEFAULTHTTPVER=1.0
+> DEFAULTHTTPVER=1.1
 
 **UPDATES**
 
@@ -101,7 +101,7 @@ Default Setting
 
 **MAX_WARN**
 
-Produces a warning of a number of MOVED responses are retrieved. This is currently unused.
+Produces a warning of a number of MOVED responses are retrieved.
 
 Default Setting
 
@@ -109,7 +109,7 @@ Default Setting
 
 **PROMPTS**
 
-Disables Nikto prompts if set to "no". This is only used to prompt for proxy authentication and sending updates.
+Disables Nikto prompts if set to "no". 
 
 Default Setting
 
@@ -121,7 +121,7 @@ The IP address that Nikto will use to update the databases and plugins, or will 
 
 Default Setting
 
-> CIRT=174.142.17.165
+> CIRT=107.170.99.251
 
 **PROXYHOST, PROXYPORT, PROXYUSER, PROXYPASS**
 
@@ -141,7 +141,7 @@ Default Setting
 
 Adds the supplied cookie(s) to all requests made via Nikto. This is generally useful is an authentication cookie is required for a website. Separate cookies with a semi-colon, for example:
 
-> STATIC-COOKIE="cookie1"="cookie value";"cookie2"="cookie val"
+> STATIC-COOKIE="name=value";"something=nothing";
 
 Default Setting
 
@@ -187,3 +187,10 @@ Default Setting
 
 > USERAGENT=Mozilla/5.00 (Nikto/@VERSION) (Evasions:@EVASIONS) (Test:@TESTID)
 
+**FAILURES**
+
+Number of failures before giving up. Set to 0 to disable entirely.
+
+Default Setting
+
+> FAILURES=20
