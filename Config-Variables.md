@@ -87,11 +87,11 @@ This item can be set to one of the below values:
 
 use auto-selection
 
-**LW_SSL_ENGINE=SSL**
+>LW_SSL_ENGINE=SSL
 
 use Net::SSL
 
-**LW_SSL_ENGINE=SSLeay**
+>LW_SSL_ENGINE=SSLeay
 
 use Net::SSLeay
 
