@@ -30,7 +30,7 @@
 
 **Output and Reports**
 * [[Export Formats]]
-* [[HTML and XML Customization]]
+* [[Report Customization]]
 
 **Test Writing**
 * [[Scan Database Field Values]]
