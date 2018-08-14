@@ -172,3 +172,18 @@ Default Setting
 > DBDIR=EXECDIR/databases
 
 > DOCDIR=EXECDIR/docs
+
+**USERAGENT**
+
+Set Nikto's User-Agent string. Variables can be set to be replaced on requests:
+
+> @VERSION     - Nikto version
+
+> @TESTID      - Test identifier
+
+> @EVASIONS    - List of active evasions
+
+Default Setting
+
+> USERAGENT=Mozilla/5.00 (Nikto/@VERSION) (Evasions:@EVASIONS) (Test:@TESTID)
+
