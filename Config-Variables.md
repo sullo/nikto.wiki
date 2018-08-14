@@ -130,8 +130,11 @@ Address, port and username password of a proxy to relay all requests through. No
 Default Setting
 
 > PROXYHOST=
+
 > PROXYPORT=
+
 > PROXYUSER=
+
 > PROXYPASS=
 
 **STATIC-COOKIE**
@@ -161,7 +164,11 @@ Defines where to find the location of Nikto, its plugins, databases, XML/HTML te
 Default Setting
 
 > EXECDIR=.
+
 > PLUGINDIR=EXECDIR/plugins
+
 > TEMPLATEDIR=EXECDIR/templates
+
 > DBDIR=EXECDIR/databases
+
 > DOCDIR=EXECDIR/docs
