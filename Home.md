@@ -38,6 +38,7 @@
 * [[Scan Database Syntax]]
 
 **Plugin Writing**
+* [[Plugin Overview]]
 * [[Initialization Phase]]
 * [[Start hook]]
 * [[Reconnaissance Phase]]
