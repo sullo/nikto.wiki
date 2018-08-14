@@ -193,4 +193,6 @@ Number of failures before giving up. Set to 0 to disable entirely.
 
 Default Setting
 
-> FAILURES=20
+```
+FAILURES=20
+```
