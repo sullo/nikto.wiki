@@ -1,4 +1,77 @@
 ```
+2013-xx-xx Nikto 2.1.6 release
+        - Add -Option to override nikto.conf settings
+        - Removed JSON-PP.pm in favor of requiring JSON::PP be installed for -Savedir usage
+        - Added check_modules() to check for required/optional perl modules in help output, version check, etc.
+        - Added running average of last 10/100 requests to STATUS line output
+        - Cleanup of load_modules to remove duplicate code
+        - Added nikto.conf variable FAILURES, and nikto now terminate host scanning after this many HTTP request failures (not response codes, complete fails).
+        - Added nikto_ms10070.plugin to check for MS10-070
+        - Load modules inside a sub routine so errors can be reported
+        - No longer optionally load some modules, namely POSIX, Time::Local and Time::HiRes--require them
+        - Mask passwords from -id in report output, thanks to Iggy "I want a cameo" Frankovic
+        - mtime is no longer mangled in inode output, thanks to Anna at qcic.nl
+        - Moved development to Github (note new ticket numbers): https://github.com/sullo/nikto/
+        - Added nikto_sitezip.plugin to look for compressed archives of sites
+        - Fix Anti-IDS encoding
+        - Added 'admin console' category to db_tests
+        - Issue #106: Report total requests instead of total checks loaded
+        - Issue #82: Added plugin to check for Apache mod_negotiation bruteforcing
+        - Issue #46: Double directory names in report
+        - Issue #24: Don't return headers distinctly from nfetch
+        - Issue #22: Add location to db_favicon
+        - Issue #11: Alert on HTTP PATCH available
+2012-09-16 Nikto 2.1.5 release
+        - Ticket 261: Update CSV report to include banner info and put data into proper columns
+        - Ticket 247: Move etag header check to postfetch so no additional requests are made
+        - Ticket 245: Liberal use of CDATA in XML report to prevent problems. Thanks to Peter Wang for reporting.
+        - Ticket 242: nikto_headers.plugin now uses nfetch instead of direct LW calls
+        - Ticket 234: Add plugin for crossdomain.xml (and clientaccesspolicy.xml) to look for wildcards and warn about entries
+        - Ticket 233: Fix bad values in robots.txt from causing crashes
+        - Ticket 229: Don't repeat XML headers if appending to an existing report file, thanks to digininja for idea
+        - Ticket 228: Add client SSL certificate support. Thanks to monnerat for code submission!
+        - Ticket 226: Add GMT offset to time outputs        - Ticket 225: Template variables now have terminating hash to prevent collisions
+        - Ticket 224: Space in robots.txt kills scanner
+        - Ticket 222: Fix problems with banner parsing related to spaces, should result in fewer missed matches which should be hits.
+        - Ticket 220: Certificate wildcard matching incorrect
+        - Ticket 217: Add -IgnoreCode option to allow db_404_strings' @CODE at the command line
+        - Ticket 214: Relocate databases to 'databases/' directory from 'plugins/'
+        - Ticket 211: Shuffled some information in HTML report and added more summary data. Added error count and total check count to XML (note: DTD change).
+        - Ticket 209: Find IPs in HTTP headers
+        - Ticket 202: -maxtime maximum execution time per host (seconds)
+        - Ticket 175: -until run until specified time or duration
+        - Ticket 174: Checked for sites parked at hosting providers or advertising pages
+        - Ticket 161: robots.txt now checks for listed files (content search, etc.)
+        - Ticket 91: Identification of WEBrick fails. Updates made to handle banners with multiple items but no spaces
+        - Ticket 74: Removed 'single' mode code from nikto. There are better tools for this nowadays.
+        - Ticket 57: nfetch no longer uses global request/response hashes
+        - Ticket 1: Save full response on positive, plaintext & JSON
+        - Completely remove cache functionality as it was near worthless and added a lot of overhead
+        - Including JSON-PP source to not require JSON installation. http://search.cpan.org/~makamaka/JSON-2.53/lib/JSON/backportPP.pm
+        - Add IP address to CSV output. NOTE: this changes a parse-able report format!
+        - add_vulnerability now takes in %request and %response for saving of data
+        - nfetch() now returns headers received as argument 6--no more hash reference over-writing headers to send
+        - Added sub get_ips() to centralize IP extraction from strings
+        - Output file name now takes '.' which will auto-generate output filename like nikto_hostname_port.EXT
+        - Fix -root not appearing in report output, reported by Cédric Michel
+        - nikto_favicon.plugin checks for icons in <link> tags
+        - Add nikto_paths.plugin to look for things to add to db_variables values
+        - Items found in robots.txt are now added to values from db_variables
+        - Keep tokens from getting into %db_extensions, thanks to Erik Cabetas
+        - Fix vhost not being set properly, thanks to Brian Poole
+        - Fix crash on invalid regex chars in robots.txt (dis)allow lines
+        - Default to use Net::SSL instead of Net::SSLeay as a result of too many memory issues in SSLeay
+2011-06-14
+        - Fix condition where match_1 or match_1_or are 4xx response code
+        - Fix condition where blank prefix added via change_variables
+        - Fix some cases where root dir not showing up in screen/report output
+2011-03-30
+        - Ticket 208: Strengthen IP matching in cookies (nikto_cookies.plugin)
+        - Ticket 207: -findonly emulation now enables reporting plugins and screen output mimics versions < 2.1.4
+        - Ticket 199: Allow user to specify SSL library to be used by LW2
+        - Ticket 198: Add -Userdbs to run only user databases. 'all' loads all user databases and no standard. 'tests' or nothing only loads udb_tests instead of db_tests
+        - Fix date_disp for incorrect mday increment, thanks noop.0352.ja for notification
+        - Print web ports found in gnmap input files, thanks @mubix
 2011-02-20 Nikto 2.1.4 release
         - Tickets 148, 160, 188: XML CHANGES: 
                 - Removed 'cyphers' from DTD (was never populated via the code)
