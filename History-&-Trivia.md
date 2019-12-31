@@ -4,7 +4,7 @@ Over the course of two years Nikto's code evolved into the most popular freely a
 
 In 2008, David Lodge officially joined the development team and assumed leadership of Nikto while Chris Sullo pursued another committment. In 2009, Sullo rejoined the project.
 
-The original changelog can be found here: [[Old CHANGES.txt file]].
+The original changelog can be found in the [[Old CHANGES.txt file]].
 
 
 ![Gort!](https://upload.wikimedia.org/wikipedia/en/0/03/Gort_Firing.jpg)
