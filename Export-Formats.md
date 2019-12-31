@@ -12,3 +12,4 @@ If no -Format is specified, Nikto will try to guess the format from the file ext
 
 The DTD for the Nikto XML format can be found in the 'docs' directory (nikto.dtd) and should be found by default.
 
+The schema for the table used in SQL output can be found in docs/nikto_schema.sql.
