@@ -1,4 +1,4 @@
-As described above, all plugins must be able to execute in the
+As previously described, all plugins must be able to execute in the
 initialization phase or they will be ignored.
 
 A perl sub must exist called `filename_init`. The sub is passed no
