@@ -1,5 +1,3 @@
-# Initialization Phase
-
 As described above, all plugins must be able to execute in the
 initialization phase or they will be ignored.
 
