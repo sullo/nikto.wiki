@@ -66,7 +66,7 @@ Several have been deprecated, these should not be used by plugins.
 
 **@DBFILE** (read)
 
-    Placeholder used to hold the contents of **db_tests**.
+    Placeholder used to hold the contents of the file db_tests.
 
 **$PROXYCHECKED** (read) (deprecated)
 
