@@ -4,8 +4,6 @@ Many people have provided feedback, fixes, and suggestions over the years. This 
 
 * rain.forest.puppy: Whisker, LibWhisker
 
-* Jake Kouns (OSVDB).
-
 * [Jabra](http://spl0it.org) for XML DTD, XML templates and supporting code.
 
 * Stephen Valdez for extensive testing and being a great guy. Miss you, man!
@@ -22,5 +20,5 @@ Many people have provided feedback, fixes, and suggestions over the years. This 
 
 * Nikto 2 Testing: Paul Woroshow, Mark G. Spencer, Michel Arboi, Jericho, rfp.
 
-Many people have done general testing and bug reporting, suggestions, and bug reporting, including: Joe Hart, Gavin Jones, Ed Williams (Dyn_llandeilo), J DePriest, P Woroshow, [P Eronen](http://www.nixu.com), Steve Saady, Erik Cabetas
+Many people have done general testing and bug reporting, suggestions, and bug reporting over the years, including: Joe Hart, Gavin Jones, Ed Williams (Dyn_llandeilo), J DePriest, P Woroshow, [P Eronen](http://www.nixu.com), Steve Saady, Erik Cabetas
 
