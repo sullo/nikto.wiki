@@ -58,7 +58,7 @@
 
 **Licenses**
 * [[Nikto Licensing]]
-* [[Submission Copyrights and License]]
+* [[Submission Copyright and License]]
 
 **Credits**
 * [[Nikto]]
