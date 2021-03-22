@@ -65,4 +65,4 @@
 * [[Special Thanks]]
 
 **Other**
-* [[Related Tools & Projects]]
+* [[Related Tools and Projects]]
