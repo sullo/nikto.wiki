@@ -8,4 +8,3 @@ Note that I don't endorse or claim any of these are trustworthy:
 * [Nikto Batch Scanner](https://github.com/zerstoeren/nikto_batch_scanner)
 * [Perl Nikto-Parser Module](https://metacpan.org/pod/release/JABRA/Nikto-Parser-0.01/lib/Nikto/Parser.pod)
 * [MacNikto](http://www.informationgift.com/macnikto/)
-* [Wordpress scanner](https://github.com/Wphackedhelp/Wordpress-scanner)
