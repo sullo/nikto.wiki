@@ -1,8 +1,7 @@
 **Integrations/Related Projects**
-Note that I don't endorse or claim any of these are trustworthy:
+Note that the authors don't endorse or claim any of these are trustworthy:
 * [w3af](http://w3af.org/) can run the Nikto database
 * [FaradaySec](https://www.faradaysec.com/)
-* [Nikto for Windows](https://projects.giacomodrago.com/nikto-win/) (version 2.1.5)
 * [Seccubus](https://www.seccubus.com/)
 * [[Integration with Nessus]]
 * [Nikto Batch Scanner](https://github.com/zerstoeren/nikto_batch_scanner)
