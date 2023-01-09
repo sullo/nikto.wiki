@@ -1,1 +1,1 @@
-![Nikto](https://cirt.net/images/alienlogo_vectorized.png) **Documentation &copy; 2012 Chris Sullo** - https://cirt.net/
+![Nikto](https://in.pinterest.com/pin/803048177290337363/) **Documentation &copy; 2023 Jaleeljb** - https://cirt.net/
