@@ -5,7 +5,7 @@
 **Installation**
 * [PERL (*nix generic installation)](Install-Unix)
 * [[Docker]]
-* [Windows](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
+* [Windows](https://github.com/sullo/nikto/archive/master.zip)
 * [[Kali (Special Notes)]]
 
 **Usage**
