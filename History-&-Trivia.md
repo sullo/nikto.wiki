@@ -13,4 +13,4 @@ The name "Nikto" is taken from the movie "The Day the Earth Stood Still," and of
 
 **Pronunciation**
 
-Over the years, the authors heard many pronunciations of the word "Nikto." While we tends to ignore most attempts and secretly applaud those who get it right, a few are just so wrong as to warrant mention, such as "Nikito" (really).  If you must know, the "official" pronunciation should be as in "Nick-Toe". 
+Over the years, the authors heard many pronunciations of the word "Nikto." While we ignore most attempts and secretly applaud those who get it right, a few are just so wrong as to warrant mention, such as "Nikito" (really).  If you must know, the "official" pronunciation should be as in "Nick-Toe". 
