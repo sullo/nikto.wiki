@@ -16,7 +16,7 @@
 
 **Command Line Options**
 * [[Annotated Option List]]
-* [[Verbosity & Debug Output]]
+* [[Verbosity/Debug Output]]
 * [[Scan Tuning]]
 * [[Saving Requests/Responses & Replaying]]
 
