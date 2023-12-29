@@ -6,9 +6,9 @@ Any new or updated code, tests or information sent to the author or this reposit
 
 **LibWhisker**
 
-LibWhisker is licensed under the GNU General Public License (GPL), and Copyright (c) 2009, Jeff Forristal.
+LibWhisker is licensed under the BSD 2-Clause "Simplified" License, and Copyright (c) 2009, Jeff Forristal.
 
 **Tests**
 
-The tests are licensed for use with Nikto only and **not** under the GNU General Public License (GPL), and may not be reused without written consent from CIRT, Inc. 
+The tests are licensed for use with Nikto only and are **not** covered under the GNU General Public License (GPL), and may not be reused without written consent from CIRT.net. 
 
