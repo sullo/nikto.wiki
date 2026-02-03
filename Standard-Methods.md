@@ -15,16 +15,21 @@ variables defined in the global array `@VARIABLES`, which may be read
 from `db_variables`, or added by reconnaisance plugin methods.
 
 ```
-int is_404(uri, content, HTTPcode);
+int is_404(mark, uri, response);
+hashref mark
 string uri
-string content
-string HTTPcode
+hashref response
 ```
 
 Makes a guess whether the result is a real web page or an error page. As
 several web servers are badly configured and don\'t return HTTP 404
-codes when a page isn\'t found, Nikto attempts to look for common error
-pages. Returns 1 if the page looks like an error.
+codes when a page isn\'t found, Nikto uses dynamic 404 detection based
+on matcher strength and cached entries. The detection is performed on-demand
+and caches patterns for efficient subsequent checks. Returns 1 if the page
+looks like an error.
+
+**Note:** Pre-flight checks have been removed. Detection now happens dynamically
+based on the actual response patterns observed during scanning.
 
 ```
 string get_ext(uri);
@@ -132,11 +137,11 @@ This will result in an array of hashrefs with parameters:
     array[0]->{description}
 
 ```
-void add_vulnerability(mark, message, nikto_id, osvdb, method, uri, data);
+void add_vulnerability(mark, message, nikto_id, references, method, uri, data);
 hashref mark
 string message
 string nikto_id
-string osvdb
+string references
 string method
 string uri
 string data

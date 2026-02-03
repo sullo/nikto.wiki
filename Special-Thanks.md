@@ -14,11 +14,13 @@ Many people have provided feedback, fixes, and suggestions over the years. This 
 
 * Ryan Dewhurst. Domain guessing code.
 
-* Frank Breedijk. NBE exporter code.
+* Frank Breedijk. NBE exporter code (deprecated).
 
 * Sussurro. MSF exporter code (deprecated).
 
+* [Robin Login](https://digi.ninja) for years of issue reports, enhancement suggetions, tesitng, and helping on GitHub issues.
+
 * Nikto 2 Testing: Paul Woroshow, Mark G. Spencer, Michel Arboi, Jericho, rfp.
 
-Many people have done general testing and bug reporting, suggestions, and bug reporting over the years, including: Joe Hart, Gavin Jones, Ed Williams (Dyn_llandeilo), J DePriest, P Woroshow, [P Eronen](http://www.nixu.com), Steve Saady, Erik Cabetas
+Many people have done general testing and bug reporting, suggestions, and bug reporting over the years, including: Joe Hart, Gavin Jones, Ed Williams (Dyn_llandeilo), J DePriest, P Woroshow, P Eronen, Steve Saady, Erik Cabetas, and many others.
 

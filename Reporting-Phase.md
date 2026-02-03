@@ -1,5 +1,7 @@
 This is potentially the most convoluted phase as it has several hooks
-that may be used for each section in the scan\'s lifetime.
+that may be used for each section in the scan\'s lifetime. To make it worse, 
+some reports rae handled directly in code. Use the guide below to create new 
+template-based reports.
 
 The hooks are:
 

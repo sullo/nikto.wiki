@@ -67,5 +67,11 @@ The valid tuning options are:
 -   c - Remote source inclusion. Software allows remote inclusion of
     source code.
 
+-   d - WebService. Web service endpoints or related functionality.
+
+-   e - Administrative Console. Administrative interfaces or consoles.
+
+-   f - XML Injection. XML-related injection vulnerabilities.
+
 -   x - Reverse Tuning Options. Perform exclusion of the specified
     tuning type instead of inclusion of the specified tuning type.

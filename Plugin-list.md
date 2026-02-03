@@ -1,13 +1,14 @@
 In addition to the plugins, several macro "names" exist for ease of use.
 * @@DEFAULT = "@@ALL;-@@EXTRAS;tests(report:500)"
-
-  * Expanded = "httpoptions;report_csv;report_json;paths;report_xml;msgs;ms10_070;tests(report:500);apacheusers;drupal;report_text;dishwasher;cookies;shellshock;favicon;domino;cgi;sitefiles;outdated;put_del_test;report_sqlg;content_search;negotiate;strutshock;robots;clientaccesspolicy;auth;report_nbe;multiple_index;dir_traversal;ssl;report_html;apache_expect_xss;fileops;headers;parked"
+  * Default plugin set excluding extras
 * @@EXTRAS
-  * Expanded = "dictionary;siebel;embedded"
+  * Expanded = "dictionary;siebel"
+  * Additional plugins that can be excluded from default runs
 * @@ALL 
-  * Expanded = "report_csv;outdated;ssl;content_search;drupal;cgi;favicon;headers;report_json;shellshock;sitefiles;negotiate;put_del_test;report_sqlg;report_nbe;cookies;ms10_070;fileops;report_html;auth;dishwasher;dir_traversal;domino;httpoptions;report_xml;dictionary;robots;msgs;paths;parked;strutshock;apache_expect_xss;report_text;siebel;apacheusers;embedded;clientaccesspolicy;tests;multiple_index"
+  * Dynamically generated from all loaded plugins. Includes all available plugins.
 * @@NONE 
   * Expanded = ""
+  * No plugins (useful when only report formats are needed)
 
 ***
 
@@ -26,13 +27,6 @@ In addition to the plugins, several macro "names" exist for ease of use.
 * **Plugin: content_search**
 
   * Content Search - Search resultant content for interesting strings
-
-* **Plugin: drupal**
-
-  * Drupal Specific Tests - Performs a selection of drupal specific tests
-  * Options:
-    *  0: Flag to tell plugin to enumerate modules
-    *  path: Basic path for modules (can usually be found in page source).
 
 * **Plugin: cgi**
 
@@ -72,10 +66,6 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
   * Generic SQL reports - Produces SQL inserts into a generic database.
 
-* **Plugin: report_nbe**
-
-  * NBE reports - Produces a NBE report.
-
 * **Plugin: cookies**
 
   * HTTP Cookie Internal IP - Looks for internal IP addresses in cookies returned from an HTTP request.
@@ -96,18 +86,6 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
   * Guess authentication - Attempt to guess authentication realms
 
-* **Plugin: dishwasher**
-
-  * dishwasher - Look for the dishwasher directory traversal vulnerability.
-
-* **Plugin: dir_traversal**
-
-  * Directory Traversal - Check applications / servers for directory traversal vulnerabilities.
-
-* **Plugin: domino**
-
-  * IBM/Lotus Domino Specific Tests - Performs a selection of IBM/Louts Domino specific tests to identify Domino specific files accessible without authentication and the version of the server
-
 * **Plugin: httpoptions**
 
   * HTTP Options - Performs a variety of checks against the HTTP options returned from the server.
@@ -116,7 +94,7 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
   * Report as XML - Produces an XML report.
 
-* **Plugin: dictionary**
+* **Plugin: dictionary_attack**
 
   * Dictionary attack - Attempts to dictionary attack commonly known directories/files
   * Options:
@@ -141,9 +119,13 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
   * Parked Detection - Checks to see whether the host is parked at a registrar or ad location.
 
-* **Plugin: strutshock**
+* **Plugin: optionsbleed**
 
-  * strutshock - Look for the 'strutshock' vulnerability.
+  * OPTIONSBLEED (CVE-2017-9798) check - Detects OPTIONSBLEED vulnerability
+
+* **Plugin: springboot**
+
+  * Spring Boot Actuator endpoint check - Detects exposed Spring Boot Actuator endpoints and basic info leaks
 
 * **Plugin: apache_expect_xss**
 
@@ -171,14 +153,6 @@ In addition to the plugins, several macro "names" exist for ease of use.
     *  dictionary: Filename for a dictionary file of users
     *  size: Maximum size of username if bruteforcing
     *  home: Look for ~user to enumerate
-
-* **Plugin: embedded**
-
-  * Embedded Detection - Checks to see whether the host is an embedded server.
-
-* **Plugin: clientaccesspolicy**
-
-  * clientaccesspolicy.xml - Checks whether a client access file exists, and if it contains a wildcard entry.
 
 * **Plugin: tests**
 

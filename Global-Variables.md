@@ -51,11 +51,6 @@ Several have been deprecated, these should not be used by plugins.
 
     Hash containing a list of common extensions
 
-**%FoF** (read) (write)
-
-    Hash containing data for each extension and what the server produces
-    if a request for a non-existent file is requested.
-
 **%UPDATES** (read) (write)
 
     Hash containing any updates that need to be sent back to cirt.net
@@ -67,10 +62,6 @@ Several have been deprecated, these should not be used by plugins.
 **@DBFILE** (read)
 
     Placeholder used to hold the contents of the file db_tests.
-
-**$PROXYCHECKED** (read) (deprecated)
-
-    Flag to see whether connection through the proxy has been checked.
 
 **@RESULTS** (read)
 

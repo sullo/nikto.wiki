@@ -26,22 +26,12 @@ NIKTODTD=docs/nikto.dtd
 
 **RFIURL**
 
-Full URL to an file for remote file inclusion. This file should contain a call to phpinfo(), as Nikto will look for the output of that command to determine that the RFI succeeded. You may use the default cirt.net file, but please keep in mind there must be connectivity from the target server to cirt.net, it's subject to cirt.net's availability, and successful requests will be logged (by Apache). We recommend you use your own.
+Full URL to a file for remote file inclusion. This file should contain a call to phpinfo(), as Nikto will look for the output of that command to determine that the RFI succeeded. You may use the default cirt.net file, but please keep in mind there must be connectivity from the target server to cirt.net, it's subject to cirt.net's availability, and successful requests may be in web logs. We recommend you use your own.
 
 Default Setting
 
 ```
-RFIURL=http://cirt.net/rfiinc.txt?
-```
-
-**SKIPPORTS**
-
-This configuration item defines ports that would never be scanned by Nikto.
-
-Default Setting
-
-```
-SKIPPORTS=21 111
+RFIURL=https://cirt.net/public/rfiinc.txt
 ```
 
 **SKIPIDS**
@@ -152,12 +142,33 @@ PROMPTS=
 
 **CIRT**
 
-The IP address that Nikto will use to update the databases and plugins, or will send version information back to (as described in the UPDATES item).
+The hostname that Nikto will use to update the databases and plugins, or will send version information back to (as described in the UPDATES item).
 
 Default Setting
 
 ```
-CIRT=107.170.99.251
+CIRT=cirt.net
+```
+
+**VERSION_API**
+
+The URL endpoint for checking Nikto version updates and telemetry.
+
+Default Setting
+
+```
+VERSION_API=https://nikto-telemetry.csullo.workers.dev/products.json
+```
+
+**CHECK6HOST, CHECK6PORT**
+
+IPv6 connectivity check hostname and port. Used by the `-check6` flag to verify IPv6 connectivity.
+
+Default Setting
+
+```
+CHECK6HOST=ipv6.google.com
+CHECK6PORT=443
 ```
 
 **PROXYHOST, PROXYPORT, PROXYUSER, PROXYPASS**
@@ -181,6 +192,8 @@ Adds the supplied cookie(s) to all requests made via Nikto. This is generally us
 STATIC-COOKIE="name=value";"something=nothing";
 ```
 
+**Note:** Cookies from HTTP responses are automatically stored and sent with subsequent requests by default. Use the `-nocookies` flag to disable this behavior.
+
 Default Setting
 
 ```
@@ -191,12 +204,10 @@ STATIC-COOKIE=
 
 Nikto will attempt to identify targets as webservers by sending a request to fetch the / URI via certain HTTP methods. Some web servers do not implement all HTTP methods and may cause Nikto to fail to identify the web server correctly if it doesn't support the method being used.
 
-If this setting is missing from the configuration file, then Nikto will default back to the Nikto 2.02 default of HEAD.
-
 Default Setting
 
 ```
-CHECKMETHODS=HEAD GET
+CHECKMETHODS=GET
 ```
 
 **EXECDIR, PLUGINDIR, TEMPLATEDIR, DBDIR, DOCDIR**
@@ -220,6 +231,8 @@ Set Nikto's User-Agent string. Variables can be set to be replaced on requests:
 * @VERSION     - Nikto version
 * @TESTID      - Test identifier
 * @EVASIONS    - List of active evasions
+
+**Note:** By default, Nikto randomly selects a User-Agent from `db_useragents` on each request. The USERAGENT setting (or `-useragent` flag) will override this behavior and use a fixed User-Agent string instead.
 
 Default Setting
 

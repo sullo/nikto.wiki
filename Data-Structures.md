@@ -53,7 +53,7 @@ written using the `add_vulnerability` method.
 |mark     |  Hash ref to a mark data structure.|
 |message   | Message for the vulnerability.|
 |nikto_id   |Test ID (tid) of the vulnerability, this should be a unique number which\'ll identify the vulnerability.|
-|osvdb     | OSVDB reference to the vulnerability in the Open Source Vulnerability Database. This may be 0 if an OSVDB reference is not relevant or doesn\'t exist.|
+|references| References to the vulnerability (CVE IDs, URLs, etc.). This may be empty if references are not relevant or don\'t exist.|
 |method    | HTTP method used to find the vulnerability.|
 |uri       | URI for the result.|
 |result    | Any HTTP data, excluding headers.|

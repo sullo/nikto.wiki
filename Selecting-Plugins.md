@@ -18,11 +18,12 @@ This also means that we deprecate the mutate options and replace them with param
 * tests(passfiles)
 * apacheusers(enumerate,home[,dictionary:dict.txt])
 * apacheusers(enumerate,cgiwrap[,dictionary:dict.txt])
-* subdomain
 * dictionary(dictionary:dict.txt)
 
+**Note:** Mutate option 5 (subdomain enumeration) has been removed.
+
 Macros for commonly run plugin sets can also be defined in nikto.conf, for example:
-* @@MUTATE=dictionary;subdomain
+* @@MUTATE=dictionary
 * @@DEFAULT=@@ALL;-@@MUTATE;tests(report:500)
 
 These are expanded by using -list-plugins and can be overridden through -Plugins.

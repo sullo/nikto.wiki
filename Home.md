@@ -6,7 +6,6 @@
 * [PERL (*nix generic installation)](Install-Unix)
 * [[Docker]]
 * [Windows](https://github.com/sullo/nikto/archive/master.zip)
-* [[Kali (Special Notes)]]
 
 **Usage**
 * [[Basic Testing]]
