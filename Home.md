@@ -1,3 +1,5 @@
+Documentation for Nikto version 2.6.0
+
 **Introduction**
 * [Overview & Description](Overview-&-Description)
 * [History & Trivia](History-&-Trivia)

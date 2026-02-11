@@ -152,12 +152,12 @@ CIRT=cirt.net
 
 **VERSION_API**
 
-The URL endpoint for checking Nikto version updates and telemetry.
+The URL endpoint for checking Nikto version updates.
 
 Default Setting
 
 ```
-VERSION_API=https://nikto-telemetry.csullo.workers.dev/products.json
+VERSION_API=https://nikto.cirt.net/products.json
 ```
 
 **CHECK6HOST, CHECK6PORT**
