@@ -66,6 +66,10 @@ In addition to the plugins, several macro "names" exist for ease of use.
 
   * Generic SQL reports - Produces SQL inserts into a generic database.
 
+* **Plugin: report_sqld**
+
+  * SQL Direct Database reports - Inserts scan results directly into MySQL or PostgreSQL via DBI. See [[SQL Direct Reporting]].
+
 * **Plugin: cookies**
 
   * HTTP Cookie Internal IP - Looks for internal IP addresses in cookies returned from an HTTP request.

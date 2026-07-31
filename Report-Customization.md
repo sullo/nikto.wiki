@@ -6,4 +6,4 @@ All valid variables are used in these templates.
 
 The copyright statements must not be removed from the htm_end.tmpl without placing them in another of the templates. It is a violation of the Nikto licence to remove these notices.
 
-Some reports, such as XML, JSON, and SQL, do not have template files and are handled by code.
+Some reports, such as XML, JSON, SQL, and SQL Direct (`sqld`), do not have template files and are handled by code.

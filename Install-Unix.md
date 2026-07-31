@@ -36,6 +36,11 @@ Other required/helpful modules (most/all included in Perl installations):
 * Time::Piece
 * XML::Writer
 
+Optional, only for [[SQL Direct Reporting]] (`-Format sqld`):
+* DBI
+* DBD::MariaDB (preferred) or DBD::mysql — MySQL/MariaDB
+* DBD::Pg — PostgreSQL
+
 **Unsupported Situations**
 
 Several operating systems, such as Kali Linux, have packages for or come pre-installed with Nikto. While we do our best to support running on these platforms, a stand-alone portable installation is our primary focus and is what we support. If you are experiencing difficulty with one of these alternative installations, please consider checking with the OS/package maintainer as we are not aware of what changes may have been made to Nikto or its layout. 

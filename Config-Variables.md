@@ -28,10 +28,28 @@ NIKTODTD=docs/nikto.dtd
 
 Full URL to a file for remote file inclusion. This file should contain a call to phpinfo(), as Nikto will look for the output of that command to determine that the RFI succeeded. You may use the default cirt.net file, but please keep in mind there must be connectivity from the target server to cirt.net, it's subject to cirt.net's availability, and successful requests may be in web logs. We recommend you use your own.
 
+The value used for the `@RFIURL` scan variable is resolved in the following order of precedence (highest wins):
+
+1. `RFIURL` set in `nikto.conf` (or `nikto.conf.default`)
+2. `@RFIURL` in `databases/udb_variables` (user database)
+3. `@RFIURL` in `databases/db_variables` (ships with the default value below)
+
+Nikto loads `db_variables` first, then `udb_variables` (which overrides it), and finally applies the `nikto.conf` `RFIURL` if it is set and non-empty. This means the shipped default lives in the variable file, but you can still override it in `nikto.conf` exactly as before. The `RFIURL` line in `nikto.conf.default` is commented out by default so the `db_variables` value is used unless you explicitly uncomment and set it.
+
+If `@RFIURL` ends up undefined or empty after this resolution (for example, if you blank out the value in the variable file and set no `RFIURL` in `nikto.conf`), Nikto prints a warning and skips all RFI (Remote Source Inclusion, tuning `c`) tests.
+
 Default Setting
 
+`nikto.conf` (commented out, so the `db_variables` default applies):
+
 ```
-RFIURL=https://cirt.net/public/rfiinc.txt
+#RFIURL=
+```
+
+`databases/db_variables`:
+
+```
+@RFIURL=https://cirt.net/public/rfiinc.txt
 ```
 
 **SKIPIDS**
@@ -152,12 +170,12 @@ CIRT=cirt.net
 
 **VERSION_API**
 
-The URL endpoint for checking Nikto version updates.
+The URL endpoint for checking Nikto version updates on startup. Successful checks are cached for 6 hours in `EXECDIR/.last_update_check` so frequent runs do not re-query the API. Delete that file to force a fresh check, or use `-nocheck` to skip the check entirely. See [[Updating]].
 
 Default Setting
 
 ```
-VERSION_API=https://nikto.cirt.net/products.json
+VERSION_API=https://telemetry.hack.llc/products.json
 ```
 
 **CHECK6HOST, CHECK6PORT**
@@ -232,7 +250,7 @@ Set Nikto's User-Agent string. Variables can be set to be replaced on requests:
 * @TESTID      - Test identifier
 * @EVASIONS    - List of active evasions
 
-**Note:** By default, Nikto randomly selects a User-Agent from `db_useragents` on each request. The USERAGENT setting (or `-useragent` flag) will override this behavior and use a fixed User-Agent string instead.
+**Note:** By default, Nikto uses the USERAGENT string defined here. To randomly select a User-Agent from `db_useragents` on each request, use `-evasion R`. The `-useragent` flag will override both behaviors and use a fixed User-Agent string instead.
 
 Default Setting
 
@@ -248,4 +266,27 @@ Default Setting
 
 ```
 FAILURES=20
+```
+
+**DB_TYPE / DB_HOST / DB_PORT / DB_NAME / DB_TABLE**
+
+Settings for [[SQL Direct Reporting]] (`-Format sqld`). All are commented out in `nikto.conf.default` until you enable them. Credentials are not stored here; use the `NIKTO_DB_USER` and `NIKTO_DB_PASS` environment variables instead.
+
+| Variable | Default (when uncommented / implied) | Notes |
+| --- | --- | --- |
+| `DB_TYPE` | _(none)_ | Required: `mysql` or `postgresql` |
+| `DB_HOST` | _(none)_ | Required. For MySQL, `localhost` is converted to `127.0.0.1` so port-based TCP is used. |
+| `DB_PORT` | `3306` / `5432` | Optional; default depends on `DB_TYPE` |
+| `DB_NAME` | _(none)_ | Required database name |
+| `DB_TABLE` | `nikto_table` | Optional table name |
+
+Default Setting (`nikto.conf.default`, commented out):
+
+```
+#DB_TYPE=mysql
+#DB_HOST=localhost
+#DB_PORT=3306
+#DB_NAME=nikto
+#DB_TABLE=nikto_table
+# NOTE: -> Set credentials in environment vars: NIKTO_DB_USER and NIKTO_DB_PASS
 ```

@@ -15,3 +15,5 @@ The configuration files are formated like a standard Unix configuration file: bl
 **Variables**
 
 See the main article [[Config Variables]] for all configuration variables.
+
+For live database reporting (`-Format sqld`), also see [[SQL Direct Reporting]] for the `DB_*` settings and the `NIKTO_DB_USER` / `NIKTO_DB_PASS` environment variables.

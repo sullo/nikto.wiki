@@ -1,4 +1,4 @@
-Documentation for Nikto version 2.6.0
+Documentation for Nikto version 2.6.1
 
 **Introduction**
 * [Overview & Description](Overview-&-Description)
@@ -6,7 +6,7 @@ Documentation for Nikto version 2.6.0
 
 **Installation**
 * [PERL (*nix generic installation)](Install-Unix)
-* [[Docker]]
+* [[Docker]] (official image on Docker Hub / GHCR)
 * [Windows](https://github.com/sullo/nikto/archive/master.zip)
 
 **Usage**
@@ -31,6 +31,7 @@ Documentation for Nikto version 2.6.0
 
 **Output and Reports**
 * [[Export Formats]]
+* [[SQL Direct Reporting]]
 * [[Report Customization]]
 
 **Test Writing**
